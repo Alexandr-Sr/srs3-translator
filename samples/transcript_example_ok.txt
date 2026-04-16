@@ -1,0 +1,1 @@
+Today we will discuss tokenization, embedding, and the role of a knowledge base in retrieval augmented generation. The lecture also explains how alignment helps preserve terminology across translated content.

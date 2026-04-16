@@ -1,0 +1,1 @@
+Today we will discuss tokenization, embedding, and a new concept called semantic stitching. Later, we compare retrieval augmented generation with a lightweight model adapter and a custom terminology bridge.

@@ -1,0 +1,10 @@
+lecture = lecture / учебная лекция
+summary = summary / краткое учебное изложение
+embedding = embedding / векторное представление
+model = model / модель
+tokenization = tokenization / токенизация
+retrieval augmented generation = RAG / генерация с поиском по знаниям
+knowledge base = база знаний
+multimodal = мультимодальный
+transcript = transcript / транскрипт
+alignment = alignment / выравнивание терминов

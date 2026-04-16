@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+crewai
+crewai-tools
+pydantic
+pypdf
+python-docx
+google-generativeai

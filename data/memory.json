@@ -1,0 +1,27 @@
+{
+  "course_id": "CS-301",
+  "confirmed_terms": {
+    "embedding": "embedding / векторное представление",
+    "model": "model / модель",
+    "tokenization": "tokenization / токенизация",
+    "lecture": "lecture / учебная лекция",
+    "alignment": "alignment / выравнивание терминов",
+    "retrieval augmented generation": "RAG / генерация с поиском по знаниям",
+    "knowledge base": "база знаний"
+  },
+  "preferred_tone": "академический",
+  "notes": [
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Подтверждаю итоговую версию.\nОставить в итоговом переводе только доменные термины:\ntokenization, embedding, knowledge base, retrieval augmented generation, RAG, lecture, alignment.\nОбщеупотребительные слова и морфологические формы не считать отдельными терминами.\nСпорные термины: augmented, generation, retrieval, knowledge, explains",
+    "Подтверждаю итоговую версию.\nОставить в итоговом переводе только доменные термины:\ntokenization, embedding, knowledge base, retrieval augmented generation, RAG, lecture, alignment.\nОбщеупотребительные слова и морфологические формы не считать отдельными терминами.\nСпорные термины: augmented, generation, retrieval, knowledge, explains",
+    "Подтверждаю итоговую версию.\nОставить в итоговом переводе только доменные термины:\ntokenization, embedding, knowledge base, retrieval augmented generation, RAG, lecture, alignment.\nОбщеупотребительные слова и морфологические формы не считать отдельными терминами.\nСпорные термины: augmented, generation, retrieval, knowledge, explains, preserve, terminology, translated — оставить как требующие уточнения, но не включать в список ключевых терминов.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев.",
+    "Авто-запуск без дополнительных комментариев."
+  ]
+}
